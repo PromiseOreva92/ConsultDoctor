@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/home_fragment" android:icon="@drawable/outline_local_hospital_18" android:title="Home"/>
+    <item android:id="@+id/diagnosis_fragment" android:icon="@drawable/outline_settings_suggest_18" android:title="Diagnosis"/>
+    <item android:title="" android:enabled="true"/>
+    <item android:id="@+id/doctor_fragment" android:icon="@drawable/baseline_call_18" android:title="Call a Doctor"/>
+    <item android:id="@+id/faq_fragment" android:icon="@drawable/outline_medical_services_18" android:title="FAQ"/>
+</menu>
